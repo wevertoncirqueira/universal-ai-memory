@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.sqlite3*
+*.zip
+*.log
+.env*
+corporate-roots.json
+roots-local.json
+client_secret*.json
+token.bin
+.obsidian/
+.tokensave/
+
+# Conteúdo do cofre: nunca versionar
+AI-MEMORY/*.md
+AI-MEMORY/01-Projetos/
+AI-MEMORY/02-Conhecimento/
+AI-MEMORY/03-Desenvolvedor/
+AI-MEMORY/99-Arquivo/
+AI-MEMORY/PAINEL/
+AI-MEMORY/00-Sistema/caminhos.json
+AI-MEMORY/00-Sistema/CAMINHOS.md
+AI-MEMORY/00-Sistema/ESTADO-ATUAL.md
+AI-MEMORY/00-Sistema/MEMORY-LAB/

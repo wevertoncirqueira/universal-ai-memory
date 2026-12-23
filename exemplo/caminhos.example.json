@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "verified": "",
+  "bases": {},
+  "projects": {
+    "meu-projeto": {
+      "scope": "pessoal",
+      "paths": [
+        {"id": "repo", "path": "{DEV}/meu-projeto", "kind": "repo", "status": "oficial", "note": "Diretorio de trabalho"}
+      ],
+      "git": [],
+      "commands": {"testar": "python -m pytest"},
+      "docs": [],
+      "paas": [],
+      "pending": []
+    }
+  }
+}

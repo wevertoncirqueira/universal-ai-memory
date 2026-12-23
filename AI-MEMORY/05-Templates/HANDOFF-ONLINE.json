@@ -1,0 +1,9 @@
+{
+  "project": "memory-lab",
+  "title": "Retomada do trabalho",
+  "state": "Estado observado e fontes específicas para conferir.",
+  "changes": "Alterações significativas e seus identificadores.",
+  "tests": "Somente os testes realmente executados, com resultado. Indique se nenhum rodou.",
+  "pending": "Pendências, bloqueios e premissas que precisam de validação.",
+  "next_steps": "Primeira ação concreta para retomar."
+}

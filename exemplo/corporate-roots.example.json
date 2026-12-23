@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "canonical": {
+    "classes": ["interna"],
+    "agents": ["local", "claude"],
+    "export": false,
+    "authorization": "descreva quem autorizou, quando e em que escopo",
+    "projects": {
+      "meu-projeto-interno": {
+        "repo": "C:/caminho/do/repo",
+        "storage": true,
+        "sync": true,
+        "access": ["local", "claude"],
+        "export": false
+      }
+    }
+  }
+}
