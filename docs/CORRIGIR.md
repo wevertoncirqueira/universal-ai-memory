@@ -32,7 +32,7 @@ Roda as suítes sintéticas e um ciclo de ponta a ponta (cadastro, checkpoint pe
 
 ## Problemas conhecidos (23/12/2026)
 
-1. **Scout sem ripgrep:** na máquina de origem, sem `rg` no PATH, `validar_scout.py` aprova 87/96 (grupos R1, C2 a C7, H2, H4). O CI instala ripgrep para conferir; veja o resultado da aba Actions.
+1. **Scout depende do ripgrep:** sem `rg` no PATH, `validar_scout.py` aprova 87/96 (grupos R1, C2 a C7, H2, H4). Com ripgrep instalado, o CI aprovou os 10 blocos do `testar.py` em 23/12/2026.
 2. **Limpeza intermitente:** `validar.py` passa em todas as verificações, mas às vezes cai ao apagar o diretório temporário (`WinError 32` ou `145`, arquivo ainda preso). `testar.py` mostra como aviso. A causa provável é um processo de fundo ainda usando `telemetry.sqlite3` (não confirmada).
 3. **Testes presos à instalação:** IDs de projetos e um manifesto de migração estão fixos em alguns validadores.
 4. **Só Windows:** `LOCALAPPDATA`, DPAPI e PowerShell.
