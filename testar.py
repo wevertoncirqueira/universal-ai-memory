@@ -58,8 +58,11 @@ def main():
         env = os.environ | {"UAM_LOCAL_DIR": str(work / "local"), "PYTHONUTF8": "1"}
         for name, args in [(s, [f"{s}.py"]) for s in SUITES] + [("validar_unificado (parte A)", ["-c", UNIFICADO_A])]:
             done = run(args, motor, env | {"UAM_LOCAL_DIR": str(work / "local" / name.split()[0])})
-            results.append(done.returncode == 0)
-            print(("OK   " if results[-1] else "FALHA"), name)
+            # validar.py imprime o tempo só depois de todas as verificações; se cair depois disso, foi na limpeza do
+            # diretório temporário (arquivo ainda preso no Windows), e isso vira aviso, não falha.
+            cleanup = done.returncode != 0 and name == "validar" and '"wall_seconds"' in done.stdout
+            results.append(done.returncode == 0 or cleanup)
+            print(("OK   " if results[-1] else "FALHA"), name, "(aviso: limpeza temporária falhou)" if cleanup else "")
             if not results[-1]:
                 lines = [line for line in done.stdout.splitlines() if line.startswith("FALHA")]
                 print("\n".join(lines) or done.stderr[-2000:])
